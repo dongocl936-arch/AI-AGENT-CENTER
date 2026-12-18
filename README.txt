@@ -1,2 +1,4 @@
-AI AGENT CENTER V1.0 FREE
-Upload toàn bộ các tệp vào thư mục gốc repository GitHub Pages. Settings > Pages > Deploy from a branch > main / root. Mở URL Pages bằng Safari, Chia sẻ > Thêm vào màn hình chính. Trong app, lưu URL dự án ChatGPT của bạn. Chọn vai trò, nhập yêu cầu, sao chép và mở dự án để dán. Đây là cổng truy cập, không phải hệ AI độc lập. Không tự động nộp SMAS/eDoc. Cần Internet để mở dịch vụ ngoài.
+AI AGENT CENTER V10.0
+Đọc README.md để xem hướng dẫn cài đặt và sử dụng.
+Giải nén ZIP và đưa các tệp/thư mục lên thư mục gốc repository GitHub Pages.
+Không cần API Key. Sao chép yêu cầu, mở ChatGPT và dán để xử lý.
